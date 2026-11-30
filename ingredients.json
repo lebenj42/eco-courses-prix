@@ -4,7 +4,7 @@
   "nom": "Pâtes",
   "rayon": "Épicerie",
   "unite": "kg",
-  "prix": 2.56,
+  "prix": 3.0,
   "achat": {
    "quantite": 1,
    "libelle": "paquet 1 kg"
@@ -15,17 +15,17 @@
   "enseignes": {
    "Auchan": 3.37,
    "Biocoop": 3.98,
-   "Carrefour": 2.34,
+   "Carrefour": 2.81,
    "Casino": 2.89,
-   "E.Leclerc": 1.47,
+   "E.Leclerc": 2.37,
    "Franprix": 10.32,
-   "Intermarché": 2.84,
+   "Intermarché": 3.04,
    "La Vie Claire": 2.2,
    "Match": 4.2,
    "Monoprix": 2.37,
    "Naturalia": 3.98,
-   "Netto": 15.5,
-   "Système U": 2.89
+   "Netto": 12.46,
+   "Système U": 4.12
   }
  },
  {
@@ -33,7 +33,7 @@
   "nom": "Riz long",
   "rayon": "Épicerie",
   "unite": "kg",
-  "prix": 3.72,
+  "prix": 3.7,
   "achat": {
    "quantite": 1,
    "libelle": "paquet 1 kg"
@@ -44,12 +44,12 @@
   "enseignes": {
    "Auchan": 3.92,
    "Biocoop": 5.37,
-   "Carrefour": 3.84,
+   "Carrefour": 4.52,
    "E.Leclerc": 1.75,
    "Franprix": 4.7,
    "Intermarché": 2.41,
    "Match": 7.82,
-   "Monoprix": 3.5,
+   "Monoprix": 2.7,
    "Naturalia": 5.77,
    "Spar": 2.3,
    "Système U": 3.48,
@@ -61,7 +61,7 @@
   "nom": "Semoule",
   "rayon": "Épicerie",
   "unite": "kg",
-  "prix": 2.41,
+  "prix": 2.4,
   "achat": {
    "quantite": 1,
    "libelle": "paquet 1 kg"
@@ -70,14 +70,14 @@
   "source": "open_prices",
   "date": "2026-11",
   "enseignes": {
-   "Auchan": 3.13,
+   "Auchan": 3.21,
    "Biocoop": 4.47,
-   "Carrefour": 3.29,
+   "Carrefour": 3.17,
    "E.Leclerc": 1.98,
-   "Franprix": 4.65,
+   "Franprix": 4.5,
    "Intermarché": 3.15,
    "Monoprix": 6.18,
-   "Système U": 2.22
+   "Système U": 2.45
   }
  },
  {
@@ -96,7 +96,7 @@
   "enseignes": {
    "Auchan": 3.29,
    "Biocoop": 6.4,
-   "Carrefour": 3.98,
+   "Carrefour": 3.99,
    "E.Leclerc": 3.0,
    "Franprix": 6.71,
    "Intermarché": 4.73,
@@ -111,7 +111,7 @@
   "nom": "Pois chiches (conserve)",
   "rayon": "Épicerie",
   "unite": "kg",
-  "prix": 2.99,
+  "prix": 3.01,
   "achat": {
    "quantite": 0.4,
    "libelle": "boîte 400 g"
@@ -120,14 +120,14 @@
   "source": "open_prices",
   "date": "2026-11",
   "enseignes": {
-   "Auchan": 3.75,
+   "Auchan": 3.7,
    "Biocoop": 5.6,
-   "Carrefour": 2.58,
+   "Carrefour": 2.9,
    "E.Leclerc": 2.83,
    "Franprix": 5.68,
    "Intermarché": 4.05,
    "Naturalia": 4.58,
-   "Système U": 3.44
+   "Système U": 3.46
   }
  },
  {
@@ -149,7 +149,7 @@
   "nom": "Tomates concassées",
   "rayon": "Épicerie",
   "unite": "kg",
-  "prix": 2.43,
+  "prix": 2.61,
   "achat": {
    "quantite": 0.4,
    "libelle": "boîte 400 g"
@@ -161,11 +161,11 @@
    "Auchan": 3.99,
    "Biocoop": 6.35,
    "Carrefour": 1.96,
-   "E.Leclerc": 1.38,
+   "E.Leclerc": 1.36,
    "Franprix": 5.8,
-   "Intermarché": 3.71,
+   "Intermarché": 4.07,
    "Monoprix": 3.01,
-   "Système U": 4.4
+   "Système U": 4.42
   }
  },
  {
@@ -182,7 +182,8 @@
   "source": "open_prices",
   "date": "2026-11",
   "enseignes": {
-   "E.Leclerc": 2.65
+   "E.Leclerc": 2.65,
+   "Système U": 5.47
   }
  },
  {
@@ -202,7 +203,7 @@
    "Auchan": 1.21,
    "Biocoop": 1.87,
    "Carrefour": 0.8,
-   "E.Leclerc": 0.59,
+   "E.Leclerc": 0.74,
    "Franprix": 1.25,
    "Intermarché": 0.97,
    "Naturalia": 2.96,
@@ -214,7 +215,7 @@
   "nom": "Gnocchis",
   "rayon": "Frais",
   "unite": "kg",
-  "prix": 4.66,
+  "prix": 4.7,
   "achat": {
    "quantite": 0.5,
    "libelle": "sachet 500 g"
@@ -225,9 +226,9 @@
   "enseignes": {
    "Auchan": 4.62,
    "Biocoop": 9.83,
-   "Carrefour": 6.42,
-   "E.Leclerc": 4.01,
-   "Franprix": 6.75,
+   "Carrefour": 6.28,
+   "E.Leclerc": 4.06,
+   "Franprix": 7.17,
    "G20": 5.28,
    "Intermarché": 4.81,
    "Lidl": 4.47,
@@ -296,7 +297,7 @@
   "nom": "Lait demi-écrémé",
   "rayon": "Frais",
   "unite": "l",
-  "prix": 1.25,
+  "prix": 1.22,
   "achat": {
    "quantite": 1,
    "libelle": "bouteille 1 l"
@@ -305,13 +306,13 @@
   "source": "open_prices",
   "date": "2026-11",
   "enseignes": {
-   "Auchan": 1.13,
+   "Auchan": 1.11,
    "Biocoop": 2.3,
    "Carrefour": 1.28,
    "E.Leclerc": 1.01,
-   "Franprix": 1.64,
+   "Franprix": 2.32,
    "Intermarché": 1.22,
-   "Monoprix": 1.4,
+   "Monoprix": 1.3,
    "Système U": 1.07
   }
  },
@@ -320,7 +321,7 @@
   "nom": "Crème fraîche",
   "rayon": "Frais",
   "unite": "l",
-  "prix": 3.93,
+  "prix": 3.94,
   "achat": {
    "quantite": 0.2,
    "libelle": "pot 20 cl"
@@ -331,11 +332,11 @@
   "enseignes": {
    "Auchan": 4.65,
    "Biocoop": 7.75,
-   "Carrefour": 5.99,
+   "Carrefour": 5.84,
    "E.Leclerc": 3.78,
    "Intermarché": 4.34,
    "Monoprix": 5.61,
-   "Système U": 4.44
+   "Système U": 4.65
   }
  },
  {
@@ -343,7 +344,7 @@
   "nom": "Beurre",
   "rayon": "Frais",
   "unite": "kg",
-  "prix": 9.52,
+  "prix": 9.4,
   "achat": {
    "quantite": 0.25,
    "libelle": "plaquette 250 g"
@@ -356,10 +357,10 @@
    "Biocoop": 11.96,
    "Carrefour": 10.36,
    "Casino": 10.23,
-   "E.Leclerc": 7.59,
+   "E.Leclerc": 7.76,
    "Franprix": 16.8,
    "G20": 12.94,
-   "Intermarché": 10.19,
+   "Intermarché": 10.35,
    "Lidl": 9.8,
    "Monoprix": 10.3,
    "Système U": 11.53
@@ -382,11 +383,11 @@
    "Auchan": 8.85,
    "Carrefour": 8.78,
    "Casino": 9.25,
-   "E.Leclerc": 7.31,
+   "E.Leclerc": 7.44,
    "Intermarché": 9.21,
    "Lidl": 7.53,
    "Monoprix": 9.06,
-   "Système U": 10.74
+   "Système U": 11.28
   }
  },
  {
@@ -394,7 +395,7 @@
   "nom": "Mozzarella",
   "rayon": "Frais",
   "unite": "kg",
-  "prix": 7.45,
+  "prix": 7.44,
   "achat": {
    "quantite": 0.125,
    "libelle": "boule 125 g"
@@ -404,7 +405,7 @@
   "date": "2026-11",
   "enseignes": {
    "Auchan": 7.79,
-   "Biocoop": 5.7,
+   "Biocoop": 6.3,
    "Carrefour": 6.96,
    "E.Leclerc": 7.44,
    "Intermarché": 6.42,
@@ -428,9 +429,10 @@
   "date": "2026-11",
   "enseignes": {
    "Auchan": 14.0,
+   "Biocoop": 26.6,
    "Carrefour": 19.9,
    "E.Leclerc": 12.27,
-   "Monoprix": 15.56,
+   "Monoprix": 19.93,
    "Système U": 13.15
   }
  },
@@ -439,7 +441,7 @@
   "nom": "Jambon blanc",
   "rayon": "Frais",
   "unite": "kg",
-  "prix": 14.75,
+  "prix": 14.81,
   "achat": {
    "quantite": 0.16,
    "libelle": "4 tranches"
@@ -454,9 +456,9 @@
    "E.Leclerc": 13.59,
    "Franprix": 14.67,
    "G20": 21.07,
-   "Intermarché": 10.0,
+   "Intermarché": 10.08,
    "Monoprix": 16.99,
-   "Système U": 17.74
+   "Système U": 17.96
   }
  },
  {
@@ -475,8 +477,8 @@
   "enseignes": {
    "Auchan": 6.89,
    "Biocoop": 26.33,
-   "Carrefour": 10.07,
-   "E.Leclerc": 6.55,
+   "Carrefour": 9.45,
+   "E.Leclerc": 6.38,
    "Franprix": 14.75,
    "Intermarché": 10.22,
    "Système U": 9.12
@@ -535,7 +537,7 @@
   "nom": "Saucisses de Toulouse",
   "rayon": "Boucherie",
   "unite": "kg",
-  "prix": 7.55,
+  "prix": 7.2,
   "achat": {
    "quantite": 0.5,
    "libelle": "barquette 500 g"
@@ -544,13 +546,13 @@
   "source": "open_prices",
   "date": "2026-11",
   "enseignes": {
-   "Auchan": 8.77,
-   "Carrefour": 10.79,
-   "E.Leclerc": 6.63,
+   "Auchan": 9.04,
+   "Carrefour": 10.43,
+   "E.Leclerc": 5.71,
    "Franprix": 5.6,
    "Intermarché": 7.87,
    "Match": 15.25,
-   "Système U": 9.75
+   "Système U": 9.43
   }
  },
  {
@@ -572,7 +574,7 @@
   "nom": "Thon au naturel",
   "rayon": "Épicerie",
   "unite": "kg",
-  "prix": 11.47,
+  "prix": 11.58,
   "achat": {
    "quantite": 0.14,
    "libelle": "boîte 140 g"
@@ -581,9 +583,9 @@
   "source": "open_prices",
   "date": "2026-11",
   "enseignes": {
-   "Auchan": 16.64,
+   "Auchan": 16.16,
    "Biocoop": 26.7,
-   "Carrefour": 16.21,
+   "Carrefour": 14.61,
    "Casino": 19.56,
    "E.Leclerc": 7.62,
    "Franprix": 15.85,
@@ -613,7 +615,7 @@
   "nom": "Pavés de saumon",
   "rayon": "Poissonnerie",
   "unite": "kg",
-  "prix": 22.41,
+  "prix": 22.44,
   "achat": {
    "quantite": 0.25,
    "libelle": "2 pavés 250 g"
@@ -624,13 +626,13 @@
   "enseignes": {
    "Auchan": 29.96,
    "Biocoop": 59.9,
-   "Carrefour": 22.19,
-   "E.Leclerc": 22.25,
-   "Franprix": 12.93,
+   "Carrefour": 20.85,
+   "E.Leclerc": 22.2,
+   "Franprix": 12.52,
    "Intermarché": 23.68,
    "Lidl": 15.99,
    "Monoprix": 29.16,
-   "Système U": 18.14
+   "Système U": 18.59
   }
  },
  {
@@ -638,19 +640,20 @@
   "nom": "Pommes de terre",
   "rayon": "Fruits et légumes",
   "unite": "kg",
-  "prix": 1.54,
+  "prix": 1.48,
   "achat": {
    "quantite": 2.5,
    "libelle": "filet 2,5 kg"
   },
   "placard": false,
   "source": "open_prices",
-  "date": "2026-10",
+  "date": "2026-11",
   "enseignes": {
    "Carrefour": 1.88,
    "E.Leclerc": 1.64,
    "Lidl": 0.91,
-   "Monoprix": 1.2
+   "Monoprix": 1.2,
+   "Système U": 1.14
   }
  },
  {
@@ -708,7 +711,7 @@
   "nom": "Courgettes",
   "rayon": "Fruits et légumes",
   "unite": "kg",
-  "prix": 2.29,
+  "prix": 2.25,
   "achat": {
    "quantite": 1,
    "libelle": "1 kg"
@@ -779,7 +782,7 @@
   "nom": "Poireaux",
   "rayon": "Fruits et légumes",
   "unite": "kg",
-  "prix": 2.49,
+  "prix": 2.52,
   "achat": {
    "quantite": 1,
    "libelle": "botte 1 kg"
@@ -805,7 +808,7 @@
   },
   "placard": false,
   "source": "open_prices",
-  "date": "2026-07",
+  "date": "2026-11",
   "enseignes": {
    "Carrefour": 4.74
   }
@@ -1113,7 +1116,7 @@
   "nom": "Maïs (conserve)",
   "rayon": "Épicerie",
   "unite": "kg",
-  "prix": 3.87,
+  "prix": 3.89,
   "achat": {
    "quantite": 0.285,
    "libelle": "boîte 285 g"
@@ -1122,8 +1125,8 @@
   "source": "open_prices",
   "date": "2026-10",
   "enseignes": {
-   "Auchan": 3.82,
-   "Carrefour": 5.16,
+   "Auchan": 3.86,
+   "Carrefour": 5.37,
    "Casino": 3.67,
    "E.Leclerc": 3.33,
    "Franprix": 5.33,
@@ -1162,7 +1165,7 @@
   "nom": "Lentilles vertes",
   "rayon": "Épicerie",
   "unite": "kg",
-  "prix": 3.34,
+  "prix": 3.35,
   "achat": {
    "quantite": 0.5,
    "libelle": "sachet 500 g"
@@ -1173,7 +1176,7 @@
   "enseignes": {
    "Auchan": 3.34,
    "Carrefour": 4.02,
-   "E.Leclerc": 3.3,
+   "E.Leclerc": 3.29,
    "Franprix": 6.71,
    "Intermarché": 3.76,
    "Naturalia": 6.96,
@@ -1213,7 +1216,7 @@
   "nom": "Nouilles chinoises",
   "rayon": "Épicerie",
   "unite": "kg",
-  "prix": 9.44,
+  "prix": 9.54,
   "achat": {
    "quantite": 0.25,
    "libelle": "paquet 250 g"
@@ -1223,10 +1226,10 @@
   "date": "2026-11",
   "enseignes": {
    "Auchan": 11.71,
-   "Carrefour": 7.44,
-   "E.Leclerc": 10.13,
+   "Carrefour": 7.62,
+   "E.Leclerc": 10.37,
    "Franprix": 11.25,
-   "Intermarché": 12.34,
+   "Intermarché": 12.91,
    "Monoprix": 12.32,
    "Naturalia": 18.57,
    "Spar": 7.89,
@@ -1266,7 +1269,7 @@
   "nom": "Bûche de chèvre",
   "rayon": "Frais",
   "unite": "kg",
-  "prix": 10.76,
+  "prix": 10.95,
   "achat": {
    "quantite": 0.18,
    "libelle": "bûche 180 g"
@@ -1277,7 +1280,7 @@
   "enseignes": {
    "Auchan": 12.32,
    "Carrefour": 13.06,
-   "E.Leclerc": 9.25,
+   "E.Leclerc": 9.22,
    "G20": 12.4,
    "Intermarché": 16.6,
    "Lidl": 9.45,
@@ -1358,7 +1361,8 @@
   "source": "open_prices",
   "date": "2026-11",
   "enseignes": {
-   "E.Leclerc": 12.7
+   "Carrefour": 14.69,
+   "E.Leclerc": 12.69
   }
  },
  {
@@ -1436,7 +1440,7 @@
   "nom": "Poisson pané surgelé",
   "rayon": "Surgelés",
   "unite": "kg",
-  "prix": 7.57,
+  "prix": 7.61,
   "achat": {
    "quantite": 0.4,
    "libelle": "boîte de 10"
@@ -1446,11 +1450,12 @@
   "date": "2026-11",
   "enseignes": {
    "Auchan": 13.59,
-   "Carrefour": 7.48,
-   "E.Leclerc": 7.46,
+   "Biocoop": 26.39,
+   "Carrefour": 7.54,
+   "E.Leclerc": 7.55,
    "Franprix": 12.29,
    "Intermarché": 7.44,
-   "Système U": 6.8
+   "Système U": 6.27
   }
  },
  {
@@ -1545,7 +1550,7 @@
   "nom": "Pommes",
   "rayon": "Fruits et légumes",
   "unite": "kg",
-  "prix": 2.74,
+  "prix": 2.77,
   "achat": {
    "quantite": 1.5,
    "libelle": "sachet 1,5 kg"
@@ -1554,7 +1559,7 @@
   "source": "open_prices",
   "date": "2026-11",
   "enseignes": {
-   "Biocoop": 3.44,
+   "Biocoop": 3.6,
    "Carrefour": 2.71,
    "E.Leclerc": 2.72,
    "Grand Frais": 1.99,
@@ -1602,7 +1607,7 @@
   "nom": "Olives noires dénoyautées",
   "rayon": "Épicerie",
   "unite": "kg",
-  "prix": 7.32,
+  "prix": 7.51,
   "achat": {
    "quantite": 0.16,
    "libelle": "bocal 160 g"
@@ -1614,9 +1619,9 @@
    "Auchan": 8.26,
    "Carrefour": 4.89,
    "E.Leclerc": 5.16,
-   "Intermarché": 10.96,
+   "Intermarché": 10.27,
    "Monoprix": 11.44,
-   "Système U": 9.8
+   "Système U": 10.16
   }
  },
  {
@@ -1624,7 +1629,7 @@
   "nom": "Filets d'anchois à l'huile",
   "rayon": "Épicerie",
   "unite": "kg",
-  "prix": 22.24,
+  "prix": 21.59,
   "achat": {
    "quantite": 0.08,
    "libelle": "boîte 80 g"
@@ -1637,7 +1642,7 @@
    "Carrefour": 25.9,
    "E.Leclerc": 17.6,
    "Intermarché": 21.23,
-   "Système U": 41.2
+   "Système U": 42.12
   }
  },
  {
@@ -1660,7 +1665,7 @@
    "E.Leclerc": 4.24,
    "Intermarché": 3.24,
    "Monoprix": 6.59,
-   "Système U": 5.22
+   "Système U": 5.28
   }
  },
  {
@@ -1687,7 +1692,7 @@
   "nom": "Cerneaux de noix",
   "rayon": "Épicerie",
   "unite": "kg",
-  "prix": 27.28,
+  "prix": 27.27,
   "achat": {
    "quantite": 0.125,
    "libelle": "sachet 125 g"
@@ -1709,7 +1714,7 @@
   "nom": "Cacahuètes grillées",
   "rayon": "Épicerie",
   "unite": "kg",
-  "prix": 3.4,
+  "prix": 3.44,
   "achat": {
    "quantite": 0.2,
    "libelle": "sachet 200 g"
@@ -1755,7 +1760,7 @@
   "nom": "Miel",
   "rayon": "Épicerie",
   "unite": "kg",
-  "prix": 11.86,
+  "prix": 11.78,
   "achat": {
    "quantite": 0.5,
    "libelle": "pot 500 g"
@@ -1764,12 +1769,12 @@
   "source": "open_prices",
   "date": "2026-11",
   "enseignes": {
-   "Auchan": 13.87,
-   "Biocoop": 24.4,
+   "Auchan": 15.23,
+   "Biocoop": 23.6,
    "Carrefour": 10.87,
-   "E.Leclerc": 9.22,
+   "E.Leclerc": 9.21,
    "Franprix": 10.77,
-   "Intermarché": 12.0,
+   "Intermarché": 11.93,
    "Monoprix": 39.8,
    "Spar": 9.04,
    "Système U": 10.9
@@ -1808,7 +1813,7 @@
   "nom": "Mayonnaise",
   "rayon": "Épicerie",
   "unite": "kg",
-  "prix": 5.91,
+  "prix": 5.79,
   "achat": {
    "quantite": 0.235,
    "libelle": "bocal 235 g"
@@ -1819,16 +1824,16 @@
   "enseignes": {
    "Auchan": 5.67,
    "Biocoop": 17.81,
-   "Carrefour": 5.38,
+   "Carrefour": 5.34,
    "Casino": 8.43,
    "E.Leclerc": 4.98,
    "Franprix": 8.95,
-   "Intermarché": 6.95,
+   "Intermarché": 7.53,
    "La Vie Claire": 15.84,
    "Match": 5.28,
    "Monoprix": 8.77,
    "Naturalia": 14.62,
-   "Système U": 5.94
+   "Système U": 5.91
   }
  },
  {
@@ -1836,7 +1841,7 @@
   "nom": "Pesto au basilic",
   "rayon": "Épicerie",
   "unite": "kg",
-  "prix": 11.42,
+  "prix": 11.63,
   "achat": {
    "quantite": 0.19,
    "libelle": "pot 190 g"
@@ -1845,19 +1850,19 @@
   "source": "open_prices",
   "date": "2026-11",
   "enseignes": {
-   "Auchan": 10.15,
+   "Auchan": 10.16,
    "Biocoop": 21.35,
-   "Carrefour": 10.63,
+   "Carrefour": 10.74,
    "Casino": 10.26,
-   "E.Leclerc": 10.72,
-   "Franprix": 15.96,
-   "Intermarché": 13.75,
+   "E.Leclerc": 10.92,
+   "Franprix": 18.42,
+   "Intermarché": 13.16,
    "Lidl": 9.74,
    "Match": 11.46,
-   "Monoprix": 15.88,
+   "Monoprix": 16.25,
    "Naturalia": 21.68,
    "Spar": 20.27,
-   "Système U": 10.71
+   "Système U": 10.77
   }
  },
  {
@@ -1876,14 +1881,14 @@
   "enseignes": {
    "Auchan": 3.71,
    "Biocoop": 7.29,
-   "Carrefour": 3.22,
+   "Carrefour": 3.34,
    "Casino": 2.78,
    "E.Leclerc": 3.13,
    "Franprix": 4.4,
    "Intermarché": 3.13,
    "Monoprix": 3.31,
    "Netto": 3.17,
-   "Système U": 3.79,
+   "Système U": 3.72,
    "Vival": 5.98
   }
  },
@@ -1906,7 +1911,7 @@
   "nom": "Quinoa",
   "rayon": "Épicerie",
   "unite": "kg",
-  "prix": 7.42,
+  "prix": 7.44,
   "achat": {
    "quantite": 0.5,
    "libelle": "sachet 500 g"
@@ -1916,7 +1921,7 @@
   "date": "2026-11",
   "enseignes": {
    "Auchan": 6.26,
-   "Carrefour": 9.0,
+   "Carrefour": 8.78,
    "E.Leclerc": 5.74,
    "Franprix": 13.82,
    "Intermarché": 6.97,
@@ -2096,7 +2101,7 @@
   "nom": "Moules de bouchot",
   "rayon": "Poissonnerie",
   "unite": "kg",
-  "prix": 8.75,
+  "prix": 9.88,
   "achat": {
    "quantite": 1,
    "libelle": "filet 1 kg"
@@ -2176,7 +2181,7 @@
   "nom": "Steaks de bœuf",
   "rayon": "Boucherie",
   "unite": "kg",
-  "prix": 15.54,
+  "prix": 15.56,
   "achat": {
    "quantite": 0.5,
    "libelle": "4 steaks"
@@ -2186,10 +2191,10 @@
   "date": "2026-11",
   "enseignes": {
    "Auchan": 13.82,
-   "Carrefour": 18.1,
-   "E.Leclerc": 15.0,
+   "Carrefour": 18.36,
+   "E.Leclerc": 14.7,
    "Franprix": 15.56,
-   "Intermarché": 14.93,
+   "Intermarché": 16.26,
    "Monoprix": 13.85,
    "Système U": 20.36
   }
