@@ -1,14 +1,125 @@
 <!doctype html>
 <html lang="fr">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Eco Courses</title>
-<style>body{font-family:system-ui,sans-serif;max-width:680px;margin:0 auto;padding:24px 16px;line-height:1.55;color:#1f2a24;background:#fff9f2}a{color:#2f6a4e}</style></head>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eco Courses : les repas de la semaine, dans ton budget</title>
+<meta name="description" content="Une semaine de repas calée sur ton budget, la liste de courses chiffrée enseigne par enseigne et le magasin le moins cher. Sans pub.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Eco Courses">
+<meta property="og:title" content="Eco Courses : les repas de la semaine, dans ton budget">
+<meta property="og:description" content="Une semaine de dîners, la liste de courses chiffrée et le magasin le moins cher. Sans pub.">
+<meta property="og:image" content="https://lebenj42.github.io/eco-courses-prix/partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#3B1F5C">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<style>
+  :root { --creme:#FFF6E5; --aubergine:#3B1F5C; --discret:#6A5482; --pois:#B9E27C; --carotte:#FF9142; --blanc:#fff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--creme); color:var(--aubergine); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height:1.5; }
+  main { max-width: 560px; margin: 0 auto; padding: 32px 20px 48px; }
+  .logo { width:72px; height:72px; border-radius:20px; display:block; }
+  h1 { font-size: 2.4rem; line-height:1.05; font-weight: 900; margin: 20px 0 8px; letter-spacing:-0.02em; }
+  .accroche { font-size:1.15rem; color:var(--discret); font-weight:600; margin:0 0 24px; }
+  .bloc { border-radius:28px; padding:22px; margin: 0 0 16px; }
+  .pois { background:var(--pois); }
+  .carotte { background:var(--carotte); }
+  .carte { background:var(--blanc); border-radius:24px; padding:18px 20px; margin:0 0 12px; }
+  .bloc h2 { margin:0 0 6px; font-size:1.35rem; font-weight:900; }
+  .code { font-size: 1.6rem; font-weight: 900; letter-spacing: 0.08em; word-break: break-all; margin: 6px 0; }
+  .etiquette { font-size:.85rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; margin-top:10px; }
+  ol { margin: 10px 0 0; padding-left: 1.2em; }
+  li { margin: 4px 0; }
+  .bouton { display:inline-block; border:0; border-radius:999px; padding:14px 22px; font: inherit; font-weight:800; cursor:pointer; text-decoration:none; text-align:center; }
+  .bouton.nuit { background:var(--aubergine); color:var(--creme); }
+  .bouton.blanc { background:var(--blanc); color:var(--aubergine); }
+  .stores { display:flex; gap:10px; flex-wrap:wrap; margin: 8px 0 24px; }
+  .stores .bouton { flex:1 1 200px; }
+  .bientot { color:var(--discret); font-weight:600; margin: 0 0 24px; }
+  .atout { display:flex; gap:14px; align-items:flex-start; }
+  .atout b { display:block; }
+  .rond { flex:0 0 40px; height:40px; border-radius:50%; background:var(--pois); display:grid; place-items:center; font-weight:900; }
+  footer { margin-top: 32px; font-size:.9rem; color:var(--discret); }
+  footer a { color:var(--aubergine); }
+  [hidden] { display:none !important; }
+</style>
+</head>
 <body>
-<h1>Eco Courses</h1>
-<p>Les repas de la semaine dans ton budget, la liste de courses chiffrée et le magasin le moins cher.</p>
-<ul>
-<li><a href="confidentialite.html">Politique de confidentialité</a></li>
-<li><a href="conditions.html">Conditions d'utilisation</a></li>
-<li><a href="ingredients.json">Prix de la semaine</a> (Open Prices, licence ODbL ; Insee)</li>
-</ul>
+<main>
+  <img class="logo" src="icone.svg" alt="Logo Eco Courses">
+  <h1>Les repas de la semaine, dans ton budget.</h1>
+  <p class="accroche">Eco Courses prépare tes dîners, chiffre ta liste de courses et te dit où elle coûte le moins cher.</p>
+
+  <section id="recu" class="bloc carotte" hidden>
+    <h2 id="recu-titre">Un proche t'a envoyé sa semaine</h2>
+    <div id="recu-semaine" hidden>
+      <div class="etiquette">Code de la semaine</div>
+      <div class="code" id="code-semaine"></div>
+    </div>
+    <div id="recu-parrain" hidden>
+      <div class="etiquette">Code parrain : un mois d'Eco Courses+ offert</div>
+      <div class="code" id="code-parrain"></div>
+    </div>
+    <ol>
+      <li>Installe Eco Courses (boutons ci-dessous).</li>
+      <li>Touche « Copier les codes ».</li>
+      <li>Dans l'appli, touche « Un proche t'a envoyé sa semaine ? Entre son code » et colle.</li>
+    </ol>
+    <p style="margin:14px 0 0"><button class="bouton nuit" id="copier" type="button">Copier les codes</button></p>
+  </section>
+
+  <div class="stores" id="stores" hidden>
+    <a class="bouton nuit" id="lien-android" href="#" hidden>Télécharger sur Google Play</a>
+    <a class="bouton nuit" id="lien-ios" href="#" hidden>Télécharger sur l'App Store</a>
+  </div>
+  <p class="bientot" id="bientot">Bientôt sur Google Play et l'App Store.</p>
+
+  <section class="bloc pois">
+    <h2>Gratuit, sans pub, sans compte</h2>
+    <p style="margin:0">Tes données restent sur ton téléphone. Eco Courses+ (facultatif) débloque le reste, avec 14 jours offerts sans carte bancaire.</p>
+  </section>
+
+  <div class="carte atout"><span class="rond">1</span><div><b>Une semaine de dîners calée sur ton budget</b>Des milliers de plats, selon tes goûts, ton temps et tes allergies.</div></div>
+  <div class="carte atout"><span class="rond">2</span><div><b>La liste de courses chiffrée</b>Rayon par rayon, avec les prix relevés en magasin, enseigne par enseigne.</div></div>
+  <div class="carte atout"><span class="rond">3</span><div><b>Le magasin le moins cher</b>Compare ta liste entre les enseignes, et suis tes économies semaine après semaine.</div></div>
+
+  <footer>
+    <a href="confidentialite.html">Confidentialité</a> · <a href="conditions.html">Conditions d'utilisation</a> · <a href="ingredients.json">Prix de la semaine</a> (Open Prices, licence ODbL ; Insee)
+  </footer>
+</main>
+<script>
+  // Liens des stores : à remplir le jour de la publication.
+  const STORES = { android: '', ios: '' };
+
+  const params = new URLSearchParams(location.search);
+  const propre = (v, motif) => { const c = (v || '').toUpperCase().replace(/[^0-9A-Z]/g, ''); return motif.test(c) ? c : ''; };
+  const semaine = propre(params.get('semaine'), /^EC[0-9A-Z]{5,80}$/);
+  const parrain = propre(params.get('parrain'), /^[A-HJ-NP-Z2-9]{6}$/);
+
+  if (semaine || parrain) {
+    document.getElementById('recu').hidden = false;
+    if (semaine) { document.getElementById('recu-semaine').hidden = false; document.getElementById('code-semaine').textContent = semaine; }
+    if (parrain) { document.getElementById('recu-parrain').hidden = false; document.getElementById('code-parrain').textContent = parrain; }
+    if (!semaine) document.getElementById('recu-titre').textContent = "Un proche t'offre un mois d'Eco Courses+";
+    const texte = [semaine && 'Code semaine : ' + semaine, parrain && 'code parrain : ' + parrain].filter(Boolean).join(' · ');
+    const bouton = document.getElementById('copier');
+    bouton.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(texte); bouton.textContent = 'Codes copiés ✓'; }
+      catch { bouton.textContent = texte; }
+    });
+  }
+
+  let unStore = false;
+  for (const [nom, lien] of Object.entries(STORES)) {
+    if (!lien) continue;
+    const a = document.getElementById('lien-' + nom);
+    a.href = lien; a.hidden = false; unStore = true;
+  }
+  document.getElementById('stores').hidden = !unStore;
+  document.getElementById('bientot').hidden = unStore;
+</script>
 </body>
 </html>
